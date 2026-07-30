@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern CTA</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+</head>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#123e7c;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:30px;
+}
+
+.cta{
+    width:100%;
+    max-width:1200px;
+    padding:80px 60px;
+    border-radius:25px;
+    position:relative;
+    overflow:hidden;
+
+    background:linear-gradient(135deg,#081323,#102540,#0d3b66);
+
+    border:1px solid rgba(0,255,255,.15);
+
+    box-shadow:
+    0 0 40px rgba(0,255,255,.08),
+    inset 0 0 40px rgba(255,255,255,.02);
+}
+
+.cta::before{
+    content:'';
+    position:absolute;
+    width:320px;
+    height:320px;
+    background:#00eaff;
+    border-radius:50%;
+    filter:blur(140px);
+    top:-120px;
+    left:-80px;
+    opacity:.25;
+}
+
+.cta::after{
+    content:'';
+    position:absolute;
+    width:260px;
+    height:260px;
+    background:#0066ff;
+    border-radius:50%;
+    filter:blur(120px);
+    right:-80px;
+    bottom:-80px;
+    opacity:.30;
+}
+
+.cta-content{
+    position:relative;
+    z-index:2;
+    text-align:center;
+}
+
+.badge{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:10px 22px;
+    border-radius:50px;
+    background:rgba(255,255,255,.08);
+    color:#00eaff;
+    font-size:14px;
+    font-weight:600;
+    border:1px solid rgba(0,255,255,.25);
+    margin-bottom:25px;
+}
+
+.badge i{
+    font-size:18px;
+}
+
+.cta h1{
+    color:#fff;
+    font-size:55px;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+.cta h1 span{
+    color:#00eaff;
+}
+
+.cta p{
+    color:#cbd5e1;
+    max-width:760px;
+    margin:auto;
+    line-height:1.8;
+    font-size:17px;
+}
+
+.buttons{
+    margin-top:45px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:17px 38px;
+    border-radius:60px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.4s;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:16px;
+}
+
+.primary{
+    background:#00eaff;
+    color:#081323;
+    box-shadow:0 0 25px rgba(0,234,255,.45);
+}
+
+.primary:hover{
+    transform:translateY(-6px);
+    box-shadow:0 0 40px rgba(0,234,255,.7);
+}
+
+.secondary{
+    color:#fff;
+    border:1px solid rgba(255,255,255,.18);
+    background:rgba(255,255,255,.05);
+}
+
+.secondary:hover{
+    background:#ffffff;
+    color:#081323;
+    transform:translateY(-6px);
+}
+
+@media(max-width:768px){
+
+.cta{
+    padding:60px 30px;
+}
+
+.cta h1{
+    font-size:36px;
+}
+
+.cta p{
+    font-size:15px;
+}
+
+.buttons{
+    flex-direction:column;
+    align-items:center;
+}
+
+.btn{
+    width:100%;
+    justify-content:center;
+}
+
+}
+</style>
+<body>
+
+<section class="cta">
+
+    <div class="cta-content">
+
+        <span class="badge">
+            <i class="ri-code-s-slash-line"></i>
+            Professional Web Developer
+        </span>
+
+        <h1>
+            Let's Build Your
+            <span>Next Digital Project</span>
+        </h1>
+
+        <p>
+            I create modern, responsive, fast, and user-friendly websites
+            using the latest web technologies. Let's transform your ideas
+            into powerful digital experiences.
+        </p>
+
+        <div class="buttons">
+
+            <a href="#" class="btn primary">
+                <i class="ri-rocket-line"></i>
+                Start Project
+            </a>
+
+            <a href="#" class="btn secondary">
+                <i class="ri-message-2-line"></i>
+                Contact Me
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>
